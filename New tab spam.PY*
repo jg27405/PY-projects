@@ -1,0 +1,11 @@
+import pyautogui
+import time
+
+try:
+    while True:
+        pyautogui.keyDown('alt')
+        pyautogui.press('f4')
+        pyautogui.keyUp('alt')
+        time.sleep(0.1)  # 0.1 second delay
+except KeyboardInterrupt:
+    print("Script stopped by user")
