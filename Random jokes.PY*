@@ -1,0 +1,63 @@
+import random
+
+# Expanded list of jokes
+jokes = [
+    "Why don't skeletons fight each other? They don't have the guts.",
+    "Why did the scarecrow win an award? Because he was outstanding in his field.",
+    "I told my wife she was drawing her eyebrows too high. She looked surprised.",
+    "Why don’t eggs tell jokes? They’d crack each other up.",
+    "I’m reading a book on anti-gravity. It’s impossible to put down!",
+    "What do you call fake spaghetti? An impasta!",
+    "I asked my dog what’s two minus two. He said nothing.",
+    "What do you call cheese that isn't yours? Nacho cheese!",
+    "Why did the math book look sad? Because it had too many problems.",
+    "I couldn’t figure out how to put my seatbelt on. Then it clicked.",
+    "Why don’t oysters share their pearls? Because they’re shellfish!",
+    "What did the grape do when it got stepped on? Nothing but let out a little wine.",
+    "Why did the coffee file a police report? It got mugged!",
+    "Why don’t skeletons ever use cell phones? They don’t have the stomach for it.",
+    "I would tell you a joke about a roof... but it’s over your head.",
+    "Why did the bicycle fall over? It was two-tired!",
+    "What did one ocean say to the other ocean? Nothing, they just waved.",
+    "How does a penguin build its house? Igloos it together!",
+    "I used to be a baker, but I couldn't make enough dough.",
+    "What did the zero say to the eight? Nice belt!",
+    "Why do cows wear bells? Because their horns don't work.",
+    "Why can't you give Elsa a balloon? Because she will let it go!",
+    "What do you call a fish that plays the piano? A tuna fish!",
+    "Why did the tomato turn red? Because it saw the salad dressing!",
+    "I told my computer I needed a break, and now it won’t stop sending me Kit-Kats.",
+    "Why don’t skeletons ever fight each other? They don’t have the guts.",
+    "What did the fish say when it hit the wall? Dam!",
+    "What’s orange and sounds like a parrot? A carrot!",
+    "What do you call an alligator in a vest? An investigator!",
+    "Why don’t sharks like fast food? Because they can’t catch it!",
+    "What do you get when you cross a snowman with a vampire? Frostbite.",
+    "Why did the mushroom go to the party? Because he was a fungi!",
+    "What do you get when you cross a joke with a rhetorical question?",
+    "I’m on a whiskey diet. I’ve lost three days already.",
+    "Why did the golfer bring two pairs of pants? In case he got a hole in one.",
+    "Why don’t seagulls fly over the bay? Because then they’d be bagels.",
+    "I used to play piano by ear, but now I use my hands.",
+    "What’s the longest word in the dictionary? Smiles. Because there’s a mile between the first and last letters.",
+    "Why don’t skeletons ever use cell phones? They don’t have the stomach for it.",
+    "Why was the math book sad? It had too many problems.",
+    "How do you make holy water? You boil the hell out of it!",
+    "Why did the bicycle fall over? It was two-tired.",
+    "Why don't ants get sick? Because they have tiny ant-bodies!",
+    "How does a scientist freshen her breath? With experi-mints!",
+    "What’s a skeleton’s least favorite room? The living room.",
+    "What do you call a sleeping bull? A bulldozer.",
+    "What’s the best way to watch a fly fishing tournament? Live stream.",
+    "Why don’t skeletons ever fight each other? They don’t have the guts.",
+    "What did the ocean say to the beach? Nothing, it just waved."
+]
+
+# Function to generate a random joke
+def tell_joke():
+    return random.choice(jokes)
+
+# Main execution: Print a random joke each time the program is run
+if __name__ == "__main__":
+    print("\nHere's a random joke for you:")
+    print(tell_joke())
